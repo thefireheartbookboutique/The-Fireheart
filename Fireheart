@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>The Fireheart – Coming Soon</title>
+  <style>
+    body { margin:0; font-family: 'Georgia', serif; background:#faf8f5; color:#333; }
+    .hero { background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url('hero.jpg') center/cover; height:60vh; display:flex; align-items:center; justify-content:center; color:#fff; text-align:center; }
+    h1 { font-size:3rem; color:#d4af37; }
+    .container { padding:2rem; max-width:800px; margin:0 auto; }
+    h2 { color:#542c85; margin-top:2rem; }
+    p { line-height:1.5; }
+    .form input { padding:0.7rem; width:70%; margin-right:0.5rem; border:2px solid #542c85; }
+    .form button { padding:0.8rem 1.2rem; background:#542c85; color:#fff; border:none; cursor:pointer; }
+    .feedback { margin-top:1.5rem; padding:1rem 0; text-align:center; }
+    .feedback a { padding:0.7rem 1.2rem; background:#d4af37; color:#333; text-decoration:none; font-weight:bold; }
+    footer { margin-top:3rem; text-align:center; color:#777; font-size:0.9rem; }
+  </style>
+</head>
+<body>
+
+<div class="hero">
+  <div>
+    <h1>The Fireheart</h1>
+    <p><em>Sip, Shop & Story – Where Books Meet Brews</em></p>
+  </div>
+</div>
+
+<div class="container">
+  <h2>Sign Up for Updates</h2>
+  <form class="form">
+    <input type="email" placeholder="Your email address" required>
+    <button type="submit">Keep Me Updated</button>
+  </form>
+
+  <h2>Phase 1 – Launching with:</h2>
+  <ul>
+    <li>Artisan coffee, tea, local wine & craft beer</li>
+    <li>Curated books & monthly subscription boxes</li>
+    <li>Light fare: pastries, quiches, soups, fruit cups</li>
+  </ul>
+
+  <h2>Phase 2 – What’s Coming Soon</h2>
+  <ul>
+    <li>Cocktails with literary themes & cozy evening lounge</li>
+    <li>Thrift corner and Fireheart Loyalty Club</li>
+    <li>Local artisan gallery & rental space for events</li>
+  </ul>
+
+  <div class="feedback">
+    <p>We’d love your input on upcoming events and offerings!</p>
+    <a href="YOUR_SURVEY_LINK_HERE">Give Feedback →</a>
+  </div>
+
+</div>
+
+<footer>
+  Follow us on Instagram @TheFireheartVA | Designed for Amherst, VA
+</footer>
+
+</body>
+</html>
